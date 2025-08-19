@@ -35,9 +35,11 @@ static void restart() {
 }
 
 void init_isa() {
-  /* Load built-in image. */
+  /* Load built-in image. 
+   * 将内置客户程序读入客户机内存，约定客户程序读入到固定的位置，RESET_VECTOR为固定的位置*/
   memcpy(guest_to_host(RESET_VECTOR), img, sizeof(img));
 
-  /* Initialize this virtual computer system. */
+  /* Initialize this virtual computer system. 
+   * 初始化寄存器*/
   restart();
 }
