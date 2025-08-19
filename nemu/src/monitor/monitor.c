@@ -117,7 +117,7 @@ void init_monitor(int argc, char *argv[]) {
   /* Perform ISA dependent initialization. */
   init_isa();
 
-  /* Load the image(镜像客户程序) to memory. This will overwrite the built-in image. */
+  /* Load the image(镜像客户程序) to memory. This will overwrite the built-in image. 如果没指定镜像则执行内置的镜像程序*/
   long img_size = load_img();
 
   /* Initialize differential testing. */
