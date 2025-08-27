@@ -29,9 +29,10 @@ void isa_reg_display() {
 	int id = 0;
 	for(unsigned int i = 0;i < num; i+=4){
 		for(int j = 0; j < 4; ++j){
-			printf("%s:" FMT_WORD,regs[id],cpu.gpr[id]);
+			printf("%s:" FMT_WORD"	",regs[id],cpu.gpr[id]);
 			id++;
 		}	
+		printf("\n");
 	}
 }
 
