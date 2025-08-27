@@ -24,6 +24,14 @@ const char *regs[] = {
 };
 
 void isa_reg_display() {
+	static unsigned int num = sizeof(cpu.gpr)/sizeof(cpu.gpr[0]);
+
+	int id = 0;
+	for(unsigned int i = 0;i < num; i+=4){
+		for(int j = 0 j < 4; ++j){
+			printf("%s:" FMT_WORD,regs[id],cpu.gpr[id++]);
+		}	
+	}
 }
 
 word_t isa_reg_str2val(const char *s, bool *success) {
