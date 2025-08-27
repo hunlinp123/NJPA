@@ -125,13 +125,15 @@ static int cmd_si(char *args){
 
 	if(args != NULL){
 		n = (uint64_t)strtoull(args,&endptr,0);
+
+		if((endptr - args) != strlen(args)){
+			printf("please enter a number\n");
+			return 0;
+		}
+
 	}
 	else n = 1;
 
-	if((endptr - args) != strlen(args)){
-		printf("please enter a number\n");
-		return 0;
-	}
 
 	cpu_exec(n);
 	return 0;	
