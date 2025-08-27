@@ -140,16 +140,15 @@ static int cmd_si(char *args){
 }
 
 static int cmd_info(char *args){
-	if(args == NULL) return 0;
-	else if(strlen(args) != 1) return 0;
-	else if(args[0] == 'r'){
+	if(args == NULL){}
+	else if(strcmp("r",args) == 0){
 		isa_reg_display();
 	}
-	else{
+	else if(strcmp("w",args) == 0){
 	
 	} 
 
-	return 0;	
+	return 0;
 }
 
 static int cmd_x(char *args){
