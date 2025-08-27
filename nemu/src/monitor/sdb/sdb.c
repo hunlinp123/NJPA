@@ -120,7 +120,14 @@ static int cmd_help(char *args) {
 }
 
 static int cmd_si(char *args){
-	
+	static uint64_t n = 1;
+	static char* endptr;
+
+	if(args != NULL){
+		n = (uint64_t)strtoull(args,&endptr,0);
+	}
+
+	cpu_exec(n);
 	return 0;	
 }
 
