@@ -128,6 +128,11 @@ static int cmd_si(char *args){
 	}
 	else n = 1;
 
+	if((endptr - args) != strlen(args)){
+		printf("please enter a number\n");
+		return 0;
+	}
+
 	cpu_exec(n);
 	return 0;	
 }
