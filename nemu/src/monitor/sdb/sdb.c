@@ -140,13 +140,14 @@ static int cmd_si(char *args){
 }
 
 static int cmd_info(char *args){
-	if(args == NULL){}
+	if(args == NULL) printf("no argument\n");
 	else if(strcmp("r",args) == 0){
 		isa_reg_display();
 	}
 	else if(strcmp("w",args) == 0){
 	
 	} 
+	else printf("error argument\n");
 
 	return 0;
 }
