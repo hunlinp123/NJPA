@@ -161,7 +161,7 @@ static int cmd_x(char *args){
 	vaddr_t value = (uint32_t)strtoul(strtok(NULL," "),&endptr,0);
 	int len = 4;
 	for(uint32_t i = 0; i < N; ++i){
-		printf(FMT_WORD"\n",vaddr_read(value,len));
+		printf(FMT_WORD":" FMT_WORD"\n",value,vaddr_read(value,len));
 		value += 4;
 	}
 
