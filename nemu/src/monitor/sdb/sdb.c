@@ -162,6 +162,7 @@ static int cmd_x(char *args){
 	int len = 4;
 	for(uint32_t i = 0; i < N; ++i){
 		printf(FMT_WORD"\n",vaddr_read(value,len));
+		value += 4;
 	}
 
 	return 0;	
