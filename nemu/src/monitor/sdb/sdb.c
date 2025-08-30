@@ -158,7 +158,7 @@ static int cmd_x(char *args){
 	uint32_t N  = (uint32_t)strtoul(strtok(args," "),&endptr,0);
 //	char * expr = strtok(args," ",&endptr,0);
 //	word_t value = expr(strtok(args," ",&endptr,0));
-	vaddr_t value = 	(uint32_t)strtoul(strtok(args," "),&endptr,0);
+	vaddr_t value = (uint32_t)strtoul(strtok(NULL," "),&endptr,0);
 	int len = 4;
 	for(uint32_t i = 0; i < N; ++i){
 		printf(FMT_WORD"\n",vaddr_read(value,len));
