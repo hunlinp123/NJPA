@@ -85,7 +85,7 @@ static struct {
   { "q", "Exit NEMU", cmd_q },
 	{"si", "format:si [N] description:execute N instructions in a single step, N=1 when N is not specified", cmd_si},
 	{"info", "format:info r or w  description:print the information of register or watch point",cmd_info},
-	{"x", "format:x N EXPR description:find the value of EXPR and use the value as starting memory address,then output 4 bytes in hexadecimal form", cmd_x},
+	{"x", "format:x N EXPR description:find the value of EXPR and use the value as starting memory address,then output N 4 bytes in hexadecimal form", cmd_x},
 	{"p", "format:p EXPR description:pinrt the value of EXPR", cmd_p},
 	{"w", "format:w EXPR description:suspend the program when the value of EXPR change", cmd_w},
 	{"d", "format:d N description:delete the watch point with serial N number", cmd_d},
